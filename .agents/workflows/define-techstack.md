@@ -21,4 +21,4 @@ Update the `docs/02_TechStack.md` file with the finalized technologies. Add actu
 Update `docs/01_Concept.md` specifically under the `## Fundamental Design Decisions` section. Lock in the global architecture pattern (e.g., "We will use an Event-Driven Architecture with an SSOT pattern") based on the tech stack chosen.
 
 ## Step 5: Notify User
-Notify the user with the `notify_user` tool. Provide the updated `02_TechStack.md` file. Ask the user: "Are you comfortable with this Tech Stack? If so, we can now start setting up the codebase with `/init-codebase`."
+Notify the user with the `notify_user` tool. Provide the updated `02_TechStack.md` file. Ask whether they are comfortable with the tech stack and if the workflow should proceed with `/init-codebase`.
