@@ -1,6 +1,5 @@
 ---
 description: Forces proactive documentation context loading before work and automatic documentation updates after changes.
-globs:
 alwaysApply: true
 ---
 

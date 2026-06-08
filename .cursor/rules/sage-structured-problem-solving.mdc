@@ -1,6 +1,5 @@
 ---
 description: Enforces a structured 4-phase workflow (Analysis -> Concept -> Review -> Implementation).
-globs:
 alwaysApply: true
 ---
 

@@ -1,6 +1,5 @@
 ---
 description: Defines strict C4 Component (Level 3) documentation standards for files in docs/systems/.
-globs:
 alwaysApply: true
 ---
 

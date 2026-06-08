@@ -1,6 +1,5 @@
 ---
 description: Requires documenting major architecture decisions as MADR files in docs/decisions/.
-globs:
 alwaysApply: true
 ---
 
