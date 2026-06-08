@@ -6,6 +6,22 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 
 ---
 
+## [Unreleased]
+
+### ✨ Added
+
+- Added a secondary `.cursor/` directory for Cursor-first compatibility, including:
+  - `.cursor/rules/` with S.A.G.E. skill-equivalent Cursor rules (`.mdc`)
+  - `.cursor/commands/` mirroring the existing S.A.G.E. workflows
+  - `.cursor/README.md` documenting the compatibility layer
+
+### 📚 Changed
+
+- Updated README workspace anatomy to include `.cursor/` as an official secondary directory.
+- Updated `docs/Workspace_Guideline.md` to recommend copying `.cursor/` when working in Cursor.
+
+---
+
 ## [v1.0.0] – 2026-03-28 — Initial Release 🎉
 
 > **"A framework that turns chaotic AI coding agents into disciplined Lead Architects."**
