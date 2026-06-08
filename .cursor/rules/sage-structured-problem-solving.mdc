@@ -1,0 +1,27 @@
+---
+description: Enforces a structured 4-phase workflow (Analysis -> Concept -> Review -> Implementation).
+alwaysApply: true
+---
+
+# Structured Problem Solving
+
+Apply this 4-phase workflow whenever the task is more than a trivial fix:
+
+## 1. Analysis
+- Read relevant docs in `docs/` (see continuous documentation rule).
+- Understand constraints and architecture before proposing implementation.
+
+## 2. Conceptualization
+- Define a clear implementation concept.
+- Follow existing architecture patterns and standards.
+- For new systems, create a draft system doc first (see system design standards rule).
+
+## 3. User Review Gate
+- Stop before coding.
+- Present the concept to the user and ask for explicit approval.
+- Proceed only after user confirmation.
+
+## 4. Implementation & Auto-Update
+- Implement the approved concept.
+- If hard blockers invalidate the concept, stop coding, revise the concept, and ask for approval again.
+- After implementation, update related docs in `docs/`.

@@ -1,0 +1,21 @@
+---
+description: Defines strict C4 Component (Level 3) documentation standards for files in docs/systems/.
+alwaysApply: true
+---
+
+# System Design Standards
+
+For every system document in `docs/systems/` (C4 Component Level 3), keep this structure:
+
+1. Component Overview
+2. Architecture Diagram (Mermaid, required)
+3. Public Interfaces (API)
+4. Dependencies
+5. Data Structures & State Management
+6. Known Limitations / Edge Cases
+7. Testing & Verification
+
+## Mermaid safeguards
+- Keep node identifiers simple and safe.
+- Avoid unnecessary complexity and deep nesting.
+- Keep diagrams readable and robust across IDE renderers.

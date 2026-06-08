@@ -1,0 +1,23 @@
+---
+description: Requires documenting major architecture decisions as MADR files in docs/decisions/.
+alwaysApply: true
+---
+
+# Architecture Decision Records (ADR)
+
+Create an ADR whenever a significant architecture decision is made (or `/record-decision` is requested).
+
+## File location and naming
+- Store ADRs in `docs/decisions/`.
+- Use sequential numbering (for example `0004-use-x.md`).
+
+## Required MADR sections
+- Title and status/date
+- Context and Problem Statement
+- Decision Drivers
+- Considered Options
+- Decision Outcome
+- Positive Consequences
+- Negative Consequences
+
+When a new ADR is added, update decision index references if present.

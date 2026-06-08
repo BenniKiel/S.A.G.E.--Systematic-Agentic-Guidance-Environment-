@@ -41,7 +41,7 @@ S.A.G.E. is a powerful, uncompromising **"Zero-to-One"** pipeline. Instead of le
 
 ## �️ The Workspace Anatomy
 
-When you clone S.A.G.E. into your project, you get an `.agents/` brain that orchestrates everything behind the scenes:
+When you clone S.A.G.E. into your project, you get a primary `.agents/` brain and a secondary `.cursor/` compatibility layer:
 
 ```text
 SAGE-Workspace/
@@ -58,6 +58,9 @@ SAGE-Workspace/
 │       ├── define-techstack.md
 │       ├── create-system.md
 │       └── record-decision.md
+├── .cursor/                    # Cursor-native compatibility layer
+│   ├── rules/                  # Always-on Cursor rules mirroring S.A.G.E. skills
+│   └── commands/               # Cursor slash-commands mirroring S.A.G.E. workflows
 └── README.md
 ```
 

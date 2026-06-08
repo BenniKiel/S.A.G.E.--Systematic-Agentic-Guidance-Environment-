@@ -6,8 +6,8 @@ Herzlichen Glückwunsch! Du hast nun ein robustes System aufgebaut, das deine KI
 
 Wenn du ein komplett neues Projekt beginnst, musst du den Agenten erst das "Papier" geben, auf dem sie arbeiten können.
 
-1. **Ordnerstruktur kopieren:** Kopiere den gesamten `.agents/` Ordner (inklusive `skills/` und `workflows/`) aus diesem Projekt in das Root-Verzeichnis deines neuen Projekts.
-2. **Workspace initialisieren:** Öffne einen neuen Chat mit deinem Agenten (z.B. Antigravity) und schreibe einfach:
+1. **Ordnerstruktur kopieren:** Kopiere den gesamten `.agents/` Ordner (inklusive `skills/` und `workflows/`) in das Root-Verzeichnis deines neuen Projekts. Wenn du Cursor nutzt, kopiere zusätzlich `.cursor/` (mit `rules/` und `commands/`) für optimale Kompatibilität.
+2. **Workspace initialisieren:** Öffne einen neuen Chat mit deinem Agenten (z.B. Antigravity oder Cursor) und schreibe einfach:
    > *"Bitte führe den `/setup-workspace` Workflow aus."*
    Der Agent legt die leere Basisstruktur (`docs/01_Concept.md`, `docs/02_TechStack.md`, etc.) an.
 

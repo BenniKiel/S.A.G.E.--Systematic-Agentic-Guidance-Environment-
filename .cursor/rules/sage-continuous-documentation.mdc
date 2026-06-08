@@ -1,0 +1,21 @@
+---
+description: Forces proactive documentation context loading before work and automatic documentation updates after changes.
+alwaysApply: true
+---
+
+# Continuous Documentation
+
+Treat documentation as a first-class artifact.
+
+## Prolog (before task execution)
+1. Read `docs/01_Concept.md`.
+2. Read `docs/02_TechStack.md`.
+3. Never load all of `docs/systems/` blindly. Use search and read only relevant files.
+
+## Epilog (after changes)
+1. Identify impacted markdown files in `docs/`.
+2. Update affected docs immediately and proactively.
+3. If adding a new system, create/update docs in `docs/systems/`.
+4. If removing a system/code area, remove or deprecate its corresponding system doc and update indexes.
+
+Documentation and implementation must remain synchronized.
