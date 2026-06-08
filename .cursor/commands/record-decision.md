@@ -11,7 +11,7 @@ This workflow is used when the user explicitly requests an Architecture Decision
 Gather contextual information from the user's prompt or the current project state (e.g., read `02_TechStack.md`) to understand *why* this decision is being made and what alternatives might exist.
 
 ## Step 2: Determine Next ADR Number
-Look inside the `docs/decisions/` directory to see the highest numbered file (e.g., `0002-something.md`). The new ADR must be named with the sequence number `0003-<descriptive-kebab-case-title>.md`.
+Look inside the `docs/decisions/` directory to see the highest numbered file (e.g., `0002-something.md`). Use a 4-digit, zero-padded sequence for every ADR filename. If no ADR exists yet, start with `0001-<descriptive-kebab-case-title>.md`; otherwise increment the highest number (e.g., `0003-<descriptive-kebab-case-title>.md`).
 
 ## Step 3: Implement the MADR File
 Create the new markdown file in `docs/decisions/` strictly adhering to the template defined in the `architecture_decision_records` skill (Context, Drivers, Considered Options, Decision Outcome, Consequences).
